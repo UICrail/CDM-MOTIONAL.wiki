@@ -57,6 +57,7 @@ CDM is based on proven technologies that are suitable for information definition
 * RDF, RDF/OWL for expressing models and data;
 * SHACL for expressing constraints independently of models, as constraints are often product-, project-, or application-specific;
 * Various equivalent serialisation formats, either text or (compressed) binary, such as RDF-Turtle, [HDT](https://www.rdfhdt.org/what-is-hdt/), etc.
+
 [[to technology page, supporting the case for semantic web]]
 
 # CDM is rooted in industry standards
