@@ -55,7 +55,7 @@ The CDM makes extensive use of ontologies that are fundamental to engineering, s
 
 CDM is based on proven technologies that are suitable for information definition and sharing in an open world:
 * RDF, RDF/OWL for expressing models and data;
-* SHACL for expressing constraints independently of models, as constraints are often product- or project-specific;
+* SHACL for expressing constraints independently of models, as constraints are often product-, project-, or application-specific;
 * Various equivalent serialisation formats, either text or (compressed) binary, such as RDF-Turtle, [HDT](https://www.rdfhdt.org/what-is-hdt/), etc.
 
 # CDM is rooted in industry standards
@@ -64,5 +64,3 @@ Time will tell if CDM can establish itself as an industry standard. Rather than 
 * CDM federates a set of domain models, some of which are already standards (IFC:...; TRANSMODEL:...).
 * CDM re-uses open standard models whenever available and suitable (see above under "depth"), without alterations.
 * CDM "new" models are built using industry standards whenever suitable, e.g. EN15380 (rolling stock description), ISO19148 (linear referencing)...
-
-All of these are industrial standards.
