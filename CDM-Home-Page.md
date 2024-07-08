@@ -4,6 +4,8 @@
 
 CDM stands for Conceptual Data Model, in the sense of Europe's Rail MOTIONAL project.
 
+All initials should be taken with a pinch of salt <link to dedicated page>.
+
 ## ... a project
 
 The CDM is work in progress under MOTIONAL WP30, with delivery expected M40.
@@ -15,11 +17,12 @@ As per Grant Agreement, the CDM is expected to serve use cases from FP1 (MOTIONA
 Imagine there were a "download CDM" button on your user interface. Expect to get, as an outcome of MOTIONAL:
 * a set of model files (hereafter called CDM participants), and links between models; 
 * a reminder of licensing conditions for each of the participants;
-* a set of sample data files illustrating how the participants work together.
+* a set of sample data files illustrating how the participants work together;
+* a set of sample constraint files tailoring the model to a particular application (a set of use cases).
 
 # CDM history
 
-CDM comes a long way; milestones were the Shift2Rail projects In2Rail (ca. 2018) and LinX4Rail (ca. 2023).
+CDM has come a long way; milestones were the Shift2Rail projects In2Rail (ca. 2018) and LinX4Rail (ca. 2023).
 
 The In2Rail CDM ws a specification rather than a model, and suggested using railML as a basis.
 
