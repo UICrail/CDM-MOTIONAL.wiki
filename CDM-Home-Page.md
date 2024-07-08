@@ -20,6 +20,8 @@ Imagine there were a "download CDM" button on your user interface. Expect to get
 * a set of sample data files illustrating how the participants work together;
 * a set of sample constraint files tailoring the model to a particular application (a set of use cases).
 
+Above all, CDM will come with a governance scheme that is necessary for a federated model to further develop and expand.
+
 # CDM history
 
 CDM has come a long way; milestones were the Shift2Rail projects In2Rail (ca. 2018) and LinX4Rail (ca. 2023).
@@ -46,4 +48,14 @@ The CDM makes extensive use of ontologies that are fundamental to engineering, s
 * W3C Time
 * QUDT, UCUM for quantities and units
 * W3C SOSA/SSN for observation, sampling, and actuation
-* OGC GeoSPARQL
+* OGC GeoSPARQL for geographic data
+* ...
+
+## Technology
+
+CDM is based on proven technologies that are suitable for information definition and sharing in an open world:
+* RDF, RDF/OWL for expressing models and data;
+* SHACL for expressing constraints independently of models, as constraints are often product- or project-specific;
+* Various equivalent serialisation formats, either text or (compressed) binary.
+
+All of these are industrial standards.
