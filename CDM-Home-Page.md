@@ -4,7 +4,7 @@
 
 CDM stands for Conceptual Data Model, in the sense of Europe's Rail MOTIONAL project.
 
-All initials should be taken with a pinch of salt <link to dedicated page>.
+All initials should be taken with a pinch of salt: [[link to dedicated page]].
 
 ## ... a project
 
