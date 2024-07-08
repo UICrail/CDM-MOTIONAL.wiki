@@ -56,7 +56,7 @@ The CDM makes extensive use of ontologies that are fundamental to engineering, s
 CDM is based on proven technologies that are suitable for information definition and sharing in an open world:
 * RDF, RDF/OWL for expressing models and data;
 * SHACL for expressing constraints independently of models, as constraints are often product- or project-specific;
-* Various equivalent serialisation formats, either text or (compressed) binary.
+* Various equivalent serialisation formats, either text or (compressed) binary, such as RDF-Turtle, [https://www.rdfhdt.org/what-is-hdt/ HDT], etc.
 
 # CDM is rooted in industry standards
 
