@@ -58,4 +58,11 @@ CDM is based on proven technologies that are suitable for information definition
 * SHACL for expressing constraints independently of models, as constraints are often product- or project-specific;
 * Various equivalent serialisation formats, either text or (compressed) binary.
 
+# CDM is rooted in industry standards
+
+Time will tell if CDM can establish itself as an industry standard. Rather than postulating that the outcome of MOTIONAL CDM should be pushed through standardization bodies in order to become the nth data model standard, our attitude is as follows:
+* CDM federates a set of domain models, some of which are already standards (IFC:...; TRANSMODEL:...).
+* CDM re-uses open standard models whenever available and suitable (see above under "depth"), without alterations.
+* CDM "new" models are built using industry standards whenever suitable, e.g. EN15380 (rolling stock description), ISO19148 (linear referencing)...
+
 All of these are industrial standards.
