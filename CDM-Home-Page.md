@@ -36,6 +36,10 @@ LinX4Rail was the first project adopting a federated architecture; most models u
 
 The CDM is a federation of open, free-license models suitable for railway business purposes. A first selection of models was performed under the Shift2Rail project.
 
+When no suitable models are available, MOTIONAL develops small additional models to be integrated in the federation.
+
+Besides, existing models in the federation generally require "linking models" or "adapters" to be used jointly. These adapters are also part of the CDM, to be developed in MOTIONAL.
+
 ## Scope
 
 The CDM aims at potentially covering all business capability levels, from components and subsystems through infrastructure, network operations and maintenance, commercial operations, etc. Current focus is on subsystems and networks. Operations is considered by integrating the main concepts defined in TAF, TAP, and OPE TSIs.
