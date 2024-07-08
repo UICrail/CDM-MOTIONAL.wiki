@@ -1,1 +1,46 @@
-Welcome to the CDM wiki!
+# What is the CDM?
+
+## ... a name
+
+CDM stands for Conceptual Data Model, in the sense of Europe's Rail MOTIONAL project.
+
+## ... a project
+
+The CDM is work in progress under MOTIONAL WP30, with delivery expected M40.
+
+As per Grant Agreement, the CDM is expected to serve use cases from FP1 (MOTIONAL) and all other FPs, as well as System Pillar use cases. These use cases are collected under MOTIONAL WP 26.
+
+## ... and a product
+
+Imagine there were a "download CDM" button on your user interface. Expect to get, as an outcome of MOTIONAL:
+* a set of model files (hereafter called CDM participants), and links between models; 
+* a reminder of licensing conditions for each of the participants;
+* a set of sample data files illustrating how the participants work together.
+
+# CDM history
+
+CDM comes a long way; milestones were the Shift2Rail projects In2Rail (ca. 2018) and LinX4Rail (ca. 2023).
+
+The In2Rail CDM ws a specification rather than a model, and suggested using railML as a basis.
+
+LinX4Rail was the first project adopting a federated architecture; most models used UML as a modeling language, others using JSON schema or RDF/OWL. Ontologies were extracted from these models and allowed, for the first time, to represent the models in a uniform way and to establish semantic links between models (see Ontorail.org).
+
+# CDM characteristics
+
+## Federation
+
+The CDM is a federation of open, free-license models suitable for railway business purposes. A first selection of models was performed under the Shift2Rail project.
+
+## Scope
+
+The CDM aims at potentially covering all business capability levels, from components and subsystems through infrastructure, network operations and maintenance, commercial operations, etc. Current focus is on subsystems and networks. Operations is considered by integrating the main concepts defined in TAF, TAP, and OPE TSIs.
+
+Railway domains already covered are railway infrastructure and signalling (latter quite throroughly). The linking with IFC provides BIM integration. Partial coverage of 
+
+## Depth
+
+The CDM makes extensive use of ontologies that are fundamental to engineering, such as:
+* W3C Time
+* QUDT, UCUM for quantities and units
+* W3C SOSA/SSN for observation, sampling, and actuation
+* OGC GeoSPARQL
