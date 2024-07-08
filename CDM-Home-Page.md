@@ -60,9 +60,10 @@ CDM is based on proven technologies that are suitable for information definition
 
 [[to technology page, supporting the case for semantic web]]
 
-# CDM is rooted in industry standards
+# CDM is explicitly rooted in industry standards
 
 Time will tell if CDM can establish itself as an industry standard. Rather than postulating that the outcome of MOTIONAL CDM should be pushed through standardization bodies in order to become the nth data model standard, our attitude is as follows:
 * CDM federates a set of domain models, some of which are already standards (IFC:...; TRANSMODEL:...).
 * CDM re-uses open standard models whenever available and suitable (see above under "depth"), without alterations.
 * CDM "new" models are built using industry standards whenever suitable, e.g. EN15380 (rolling stock description), ISO19148 (linear referencing)...
+* Last but not least, **all standard usage or re-use is made explicit in the model itself**, hence facilitating model documentation, maintenance, and governance.
