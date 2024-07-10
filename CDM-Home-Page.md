@@ -109,5 +109,5 @@ As of today (9 July 2024):
 * Fundamental engineering notions (quantities, units, metrology...) were examined, and corresponding vocabularies are either imported (when publicly available) or created.
 * External ontologies such as GeoSPARQL (for geographic data) and SOSA/SSN (for measures) have been linked with CDM/RSM by means of lightweight adapters. Adapters are small "ontologies linking ontologies" using the same formalism (RDF/OWL).
 * Experimental use of IFC data, both in STEP format and in RDF format, has started.
-* Deliverables D30.1 and D30.2, both expected to be delivered on MOTIONAL month 40, are under development (mainly as GitHub repositories). They are intended to be submitted by the end of July 2024 as a "50% milestone", as requested by the Project Management Office.
+* Deliverables D30.1 and D30.2, both expected to be delivered on MOTIONAL month 40, are under development (mainly as GitHub repositories). They will be submitted by the end of July 2024 as a "50% milestone", as requested by the Project Management Office.
 
