@@ -57,10 +57,16 @@ The CDM makes extensive use of ontologies that are fundamental to engineering, s
 
 ## Technology
 
+### Components
+
 CDM is based on proven technologies that are suitable for information definition and sharing in an open world:
 * RDF, RDF/OWL for expressing models and data;
 * SHACL for expressing constraints independently of models, as constraints are often product-, project-, or application-specific;
 * Various equivalent serialisation formats, either text or (compressed) binary, such as RDF-Turtle, [HDT](https://www.rdfhdt.org/what-is-hdt/), etc.
+
+### Modular design
+
+Using a coordinated set of "small" vocabularies (called ontologies) describing concepts and their relationships, instead of one monolithic model (UML-style) will help addressing a variety of use cases without bloat: users can freely select the vocabularies relevant to their use cases without ever losing consistency of the model. Information (data and their semantics) can be exchanged precisely in a given context without carrying unnecessary information.
 
 [[to technology page, supporting the case for semantic web]]
 
@@ -75,11 +81,11 @@ Time will tell if CDM can establish itself as an industry standard. Rather than 
 # CDM components
 
 The first attempt to federating models for the purpose of railway engineering occurred under the Shift2Rail LinX4Rail. Members are all open models that can be used free of charge, under various licensing conditions (such as EUPL 1.2). Members models keep their autonomy. These were:
-* EULYNX DP, for signalling (class A and class B systems)
-* ERA Vocabulary (now ERA Ontology)
-* IFC, IFC Rail for BIM aspects
-* RSM, as the "skeleton and glue" for all other models
-* TRANSMODEL, for passenger operations
+* EULYNX DP 1.2, for signalling (class A and class B systems)
+* ERA Vocabulary (now ERA Ontology, current version 3.1.0 being reviewed)
+* IFC, IFC Rail (EN17632) for BIM aspects
+* RSM (RailSystemModel, by UIC), as the "skeleton and glue" for all other models
+* TRANSMODEL (EN12896), for passenger operations
 
 The list may be extended, according to the encountered use cases. This is where the RDF/OWL formalism is invaluable.
 
@@ -93,3 +99,9 @@ As demonstrated in the CHIMERA project, ontologies can be used to translate from
 
 ## a model for data exchange
 Data resting on concepts expressed in the CDM can be serialized using any of the standard formats: RDF/XML, RDF Turtle, HDT (binary, compressed), etc.
+
+# CDM status
+As of today (9 July 2024):
+* Fundamental CDM parts (topology, localisation, geometry, referencing systems), inherited from LinX4Rail, have been reviewed and found broadly adequate. Minor improvement points have been listed.
+* Adoption of semantic technologies is on the way, with RSM
+
