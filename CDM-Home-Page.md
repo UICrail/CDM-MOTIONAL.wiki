@@ -71,3 +71,14 @@ Time will tell if CDM can establish itself as an industry standard. Rather than 
 * CDM re-uses open standard models whenever available and suitable (see above under "depth"), without alterations.
 * CDM "new" models are built using industry standards whenever suitable, e.g. EN15380 (rolling stock description), ISO19148 (linear referencing)...
 * Last but not least, **all standard usage or re-use is made explicit in the model itself**, hence facilitating model documentation, maintenance, and governance.
+
+# CDM components
+
+The first attempt to federating models for the purpose of railway engineering occurred under the Shift2Rail LinX4Rail. Members are all open models that can be used free of charge, under various licensing conditions (such as EUPL 1.2). Members models keep their autonomy. These were:
+* EULYNX DP, for signalling (class A and class B systems)
+* ERA Vocabulary (now ERA Ontology)
+* IFC, IFC Rail for BIM aspects
+* RSM, as the "skeleton and glue" for all other models
+* TRANSMODEL, for passenger operations
+
+The list may be extended, according to the encountered use cases. This is where the RDF/OWL formalism is invaluable.
