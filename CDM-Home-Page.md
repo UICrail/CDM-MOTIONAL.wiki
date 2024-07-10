@@ -103,5 +103,9 @@ Data resting on concepts expressed in the CDM can be serialized using any of the
 # CDM status
 As of today (9 July 2024):
 * Fundamental CDM parts (topology, localisation, geometry, referencing systems), inherited from LinX4Rail, have been reviewed and found broadly adequate. Minor improvement points have been listed.
-* Adoption of semantic technologies is on the way, with RSM
+* In line with EU policies, adoption of semantic technologies is on the way. RSM is being entirely rewritten, switching from UML to RDF/OWL.
+* The rolling stock domain is under scrutiny, in response to multiple use cases from FP5. The rolling stock model structure is already in place (with typology, topology, geometry, components, and requirements being described independently from each other) and some ontologies are already available.
+* The operations part of the CDM (a package in RSM) was derived from TAF, TAP, and OPE TSIs in the course of the LinX4Rail works, and has been shared with the European Railway Agency for their perusal.
+* Fundamental engineering notions (quantities, units, metrology...) were examined, and corresponding vocabularies are either imported (when publicly available) or created.
+* Deliverables D30.1 and D30.2, both expected to be delivered on MOTIONAL month 40, are under development (mainly as GitHub repositories). They are intended to be submitted by the end of July 2024 as a "50% milestone", as requested by the Project Management Office.
 
