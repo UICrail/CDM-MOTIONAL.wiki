@@ -92,10 +92,10 @@ The list may be extended, according to the encountered use cases. This is where 
 # CDM usage
 
 ## a source model for platform-specific models
-Ontologies and sets of ontologies (such as the CDM) are often used as a semantic reference for human designers. A better usage is to make them the source for automated model generation and transformation.
+Ontologies and sets of ontologies (such as the CDM) are often used as a semantic reference for human designers. A better, but less widespread usage is to use ontologies as sources for automated model generation and transformation into platform-specific models, if such models are needed.
 
 ## an intermediate model for data exchange
-As demonstrated in the CHIMERA project, ontologies can be used to translate from one legacy format to another legacy format. The CDM can therefore be embraced progressively; there is no need to rewrite existing software at once.
+As demonstrated in the CHIMERA project, ontologies can be used to translate data from one legacy format to another legacy format. Legacy formats need not be replaced if and when there is no obvious benefit of doing so, or if IT resource scarcity would hinder the change. The CDM can therefore be embraced progressively; there is no need to rewrite existing software at once.
 
 ## a model for data exchange
 Data resting on concepts expressed in the CDM can be serialized using any of the standard formats: RDF/XML, RDF Turtle, HDT (binary, compressed), etc.
