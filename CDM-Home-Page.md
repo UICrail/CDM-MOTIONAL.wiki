@@ -82,3 +82,14 @@ The first attempt to federating models for the purpose of railway engineering oc
 * TRANSMODEL, for passenger operations
 
 The list may be extended, according to the encountered use cases. This is where the RDF/OWL formalism is invaluable.
+
+# CDM usage
+
+## a source model for platform-specific models
+Ontologies and sets of ontologies (such as the CDM) are often used as a semantic reference for human designers. A better usage is to make them the source for automated model generation and transformation.
+
+## an intermediate model for data exchange
+As demonstrated in the CHIMERA project, ontologies can be used to translate from one legacy format to another legacy format. The CDM can therefore be embraced progressively; there is no need to rewrite existing software at once.
+
+## a model for data exchange
+Data resting on concepts expressed in the CDM can be serialized using any of the standard formats: RDF/XML, RDF Turtle, HDT (binary, compressed), etc.
