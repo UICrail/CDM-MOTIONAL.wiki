@@ -20,7 +20,7 @@ To compile all quotations by "the Great Helmsman", a preliminary step is needed,
 
 # Technical consequences
 ## Addressability
-The most fundamental feature of semantic technologies is that everything can be designated by a URI (in the shape of 'http://example.org/some_locomotive'). This ensures addressability from anywhere.
+The most fundamental feature of semantic technologies is that everything can be designated by a URI (in the shape of 'http://example.org/fleet#some_locomotive'). This ensures addressability from anywhere.
 
 Entities that do not need to be directly addressable can be encoded as blank nodes, not consuming any URI. Example: the coordinates of a point location, that only make sense if the point has been defined beforehand (e.g. "the location of a balise").
 
