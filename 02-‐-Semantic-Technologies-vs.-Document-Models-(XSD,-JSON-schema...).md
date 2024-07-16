@@ -12,9 +12,9 @@ Semantic technologies emphasize traceability: each atomic piece of information c
 For instance, a book of quotations may have a chapter called "quotations from the Great Helmsman", containing a list of quotations. It may also have a separate chapter called "index of authors", with an entry ("the Great Helmsman") linked with said quotations chapter. Different books of quotations exist that are however hard to link - there is no simple answer to "what is a complete list of quotations by person X ?". Multiple queries against multiple books would need to be launched and summarized.
 
 Semantic technologies would consider publishing two or more ontologies instead of a book:
-* one (or more) of authors (with "the Great Helmsman" included in at least one of these), and
-* one or more of quotations.
-Each quotation would be traceable to its author.
+* one (or more) ontology of authors (with "the Great Helmsman" included in at least one of these), and
+* one or more ontology of quotations.
+Each quotation would be traceable to its author via an explicit link (an RDF property, such as "hasAuthor").
 
 To compile all quotations by "the Great Helmsman", a preliminary step is needed, namely to align all authors ontologies, declaring for instance that "the Great Helmsman" and "President Mao Zedong" are the _same_ author. This preliminary step would also be needed when compiling quotations from books, so what's the difference? The difference is, in the case of semantic web technologies, we can formally express, once and for all, that the two names refer to the same person. Other data crawlers (human as well as machines) will be able to draw consequences.
 
