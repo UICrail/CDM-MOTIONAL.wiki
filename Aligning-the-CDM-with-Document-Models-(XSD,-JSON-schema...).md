@@ -17,6 +17,6 @@ Each quotation would be traceable to its author. To compile all quotations by "t
 # Technical consequences
 In JSON or XML, a typical construct is "some container contains a list of elements". No container, no element.
 
-In RDF, the corresponding construct is "some element refers to a container". The element is always accessible but, if the reference to the container is missing, some information might be missing. The user must reflect whether this information is necessary for his particular usage.
+In RDF, the corresponding construct is "some element refers to a container". The element is always accessible but, if the reference to the container is missing, some information might be missing. The user must decide whether this information is necessary for his particular usage and draw consequences: incomplete information might still be usable. Formally, SHACL shapes can ensure completeness for particular use cases a priori, which allows to rationalize workflows. Multiple SHACL shapes can be defined on top of a __single__ set of data, matching multiple use cases: this makes the creation of multiple documents (or databases) unnecessary. Creating data subsets remains possible, but only if needed, e.g. for storage space issues.
 
 Example: in the CCS/TMS model, track edge geometries are in containers. The container bears information such as a version timestamp that is applicable to each contained element. In the CDM, the version time stamp may then be referred to by each geometry element.
