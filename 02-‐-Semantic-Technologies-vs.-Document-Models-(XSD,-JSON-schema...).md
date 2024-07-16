@@ -22,9 +22,9 @@ To compile all quotations by "the Great Helmsman", a preliminary step is needed,
 ## Addressability
 The most fundamental feature of semantic technologies is that everything can be designated by a URI (in the shape of 'http://example.org/fleet#some_locomotive'). This ensures addressability from anywhere.
 
-Entities that do not need to be directly addressable can be encoded as blank nodes, not consuming any URI. Example: the coordinates of a point location, that only make sense if the point has been defined beforehand (e.g. "the location of a balise").
-
 Setting up URI schemes to avoid naming collisions is a necessary precaution. Conversely, if (mainly for historic reasons) the same thing is represented by two or more URIs, the RDF/OWL formalism allows to state this.
+
+Entities that do not need to be directly addressable can be encoded as blank nodes, not consuming any URI. Example: the coordinates of a point location, that only make sense if the point has been defined beforehand (e.g. "the location of a balise").
 
 ## Containment relationships
 In JSON or XML, the typical construct is "some container contains another container etc. that contains a list of elements". No container(s), no element.
