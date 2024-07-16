@@ -17,6 +17,6 @@ Each quotation would be traceable to its author. To compile all quotations by "t
 # Technical consequences
 In JSON or XML, a typical construct is "some container contains a list of elements". No container, no element.
 
-In RDF, the corresponding construct is "some element refers to a container". The element is always accessible but, if the reference to the container is missing, some information might be missing. The user must reflect whether this information is necessary.
+In RDF, the corresponding construct is "some element refers to a container". The element is always accessible but, if the reference to the container is missing, some information might be missing. The user must reflect whether this information is necessary for his particular usage.
 
 Example: in the CCS/TMS model, track edge geometries are in containers. The container bears information such as a version timestamp that is applicable to each contained element. In the CDM, the version time stamp may then be referred to by each geometry element.
