@@ -19,7 +19,7 @@ To compile all quotations by "the Great Helmsman", a preliminary step is needed,
 # Technical consequences
 In JSON or XML, the typical construct is "some container contains another container etc. that contains a list of elements". No container(s), no element.
 
-In RDF, the corresponding construct is "some element (or container) is included in a container". The element is directly accessible but, if the reference to the container is missing, some information might be missing. The user must decide whether this information is necessary for his particular usage and draw consequences: incomplete information may be usable, or not.
+In RDF, the corresponding construct is inverted: "some element (or container) is included in a container". The element is directly accessible but, if the reference to the container is missing, some information might be missing. The user must decide whether this information is necessary for his particular usage and draw consequences: incomplete information may be usable, or not.
 
 Formally, SHACL shapes can ensure completeness for particular use cases a priori, which allows to rationalize workflows. Multiple SHACL shapes can be defined on top of a __single__ set of data, matching multiple use cases: this makes the creation of multiple documents (or databases) unnecessary. Creating data subsets remains possible, but only if needed, e.g. for storage space issues. But creating ad hoc subsets results in duplicates and raises sync issues, while semantic technologies would consider the WorldWideWeb as a single dataspace (with _virtually_ unlimited capacity) without duplicates, ideally (___no waste___ of resources).
 
