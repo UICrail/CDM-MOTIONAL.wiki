@@ -14,7 +14,7 @@ Semantic technologies would consider publishing two or more ontologies instead o
 * one or more of quotations.
 Each quotation would be traceable to its author.
 
-To compile all quotations by "the Great Helmsman", a preliminary step would be needed, which is to align all authors ontologies, e.g. by declaring that "the Great Helmsman" and "President Mao Zedong" are the same. This preliminary step is also needed with books. The difference is, in the case of semantic technologies, we can formally express, once and for all, that the two names refer to the same person, and other data crawlers (human as well as machines) will be able to draw consequences.
+To compile all quotations by "the Great Helmsman", a preliminary step would be needed, which is to align all authors ontologies, e.g. by declaring that "the Great Helmsman" and "President Mao Zedong" are the same author. This preliminary step would also be needed when compiling quotations from books. The difference is, in the case of semantic web technologies, we can formally express, once and for all, that the two names refer to the same person, and other data crawlers (human as well as machines) will be able to draw consequences.
 
 # Technical consequences
 In JSON or XML, the typical construct is "some container contains another container etc. that contains a list of elements". No container(s), no element.
