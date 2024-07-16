@@ -1,0 +1,22 @@
+# Problem statement
+Document models result in data being delivered in files, often of type *.xml or *.json.
+
+These files follow a document model (XML Schema definition, or JSON Schema) that foresees that atomic data are contained in (nested) containers. These containers can be construed as books, chapters, sections, paragraphs, etc., mimicking paper books, folders, or similar familiar ways of setting up documentation. The top-down perspective is dominating, although there are definitely crosslinks between quotations and authors. Main drawbacks are:
+* it is difficult to make sense of a particular piece of information without considering the whole document;
+* it is difficult to refer to other documents, as information elements have no global identifier.
+
+Semantic technologies however emphasize that each atomic piece of information should be able to be linked with the context that provides its full meaning, so the perspective is reversed. The onus is on the user to navigate these links as required to get sufficient information about the context. To facilitate her or his task, the structure of the graphs they have to navigate (A-box or assertions-box) is made publicly available (T-box or terminology-box).
+
+For instance, a book of quotations may have a chapter called "quotations from the Great Helmsman", containing a list of quotations. It may also have a separate chapter called "index of authors", with an entry ("the Great Helmsman") linked with said quotations chapter. Different books of quotations exist that are however hard to link - there is no simple answer to "what is a complete list of quotations by person X ?". Multiple queries against multiple books would need to be launched and summarized.
+
+Semantic technologies would consider publishing two or more ontologies instead of a book:
+* one (or more) of authors (with "the Great Helmsman" included in at least one of these), and
+* one or more of quotations.
+Each quotation would be traceable to its author. To compile all quotations by "the Great Helmsman", a preliminary step would be needed, which is to align all authors ontologies, e.g. by declaring that "the Great Helmsman" and "President Mao Zedong" are the same. This preliminary step is also needed with books. The difference is, in the case of semantic technologies, we can formally express, once and for all, that the two names refer to the same person, and other data crawlers (human as well as machines) will be able to draw consequences.
+
+# Technical consequences
+In JSON or XML, a typical construct is "some container contains a list of elements". No container, no element.
+
+In RDF, the corresponding construct is "some element refers to a container". The element is always accessible but, if the reference to the container is missing, some information might be missing. The user must reflect whether this information is necessary.
+
+Example: in the CCS/TMS model, track edge geometries are in containers. The container bears information such as a version timestamp that is applicable to each contained element. In the CDM, the version time stamp may then be referred to by each geometry element.
