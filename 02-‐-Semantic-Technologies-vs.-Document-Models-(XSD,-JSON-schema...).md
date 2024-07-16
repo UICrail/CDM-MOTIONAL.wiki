@@ -19,6 +19,14 @@ Each quotation would be traceable to its author via an explicit link (an RDF pro
 To compile all quotations by "the Great Helmsman", a preliminary step is needed, namely to align all authors ontologies, declaring for instance that "the Great Helmsman" and "President Mao Zedong" are the _same_ author. This preliminary step would also be needed when compiling quotations from books, so what's the difference? The difference is, in the case of semantic web technologies, we can formally express, once and for all, that the two names refer to the same person. Other data crawlers (human as well as machines) will be able to draw consequences.
 
 # Technical consequences
+## Addressability
+The most fundamental feature of semantic technologies is that everything can be designated by a URI (in the shape of 'http://example.org/some_locomotive'). This ensures addressability from anywhere.
+
+Entities that do not need to be directly addressable can be encoded as blank nodes, not consuming any URI. Example: the coordinates of a point location, that only make sense if the point has been defined beforehand (e.g. "the location of a balise").
+
+Setting up URI schemes to avoid naming collisions is a necessary precaution. Conversely, if (mainly for historic reasons) the same thing is represented by two or more URIs, the RDF/OWL formalism allows to state this.
+
+## Containment relationships
 In JSON or XML, the typical construct is "some container contains another container etc. that contains a list of elements". No container(s), no element.
 
 In RDF, the corresponding construct is inverted: "some element (or container) is included in a container". The element is directly accessible but, if the reference to the container is missing, some information might be missing. The user must decide whether this information is necessary for his particular usage and draw consequences: incomplete information may be usable, or not.
