@@ -7,7 +7,7 @@ These files follow a document model (XML Schema definition, or JSON Schema) that
 
 Admittedly, books and magazines have ISBNs and ISSNs, making formal cross-references possible at book level, but no lower. This is however the first step that ultimately led to semantic technologies (RDF, OWL, SHACL, and the Semantic Web).
 
-Semantic technologies emphasize that each atomic piece of information can be linked with the context that would provide its full meaning, so the perspective is reversed. The onus is on the user to navigate these links as required to get sufficient information about the context. To facilitate her or his task, the structure of the graphs they have to navigate (A-box or assertions-box) is made publicly available (T-box or terminology-box).
+Semantic technologies emphasize traceability: each atomic piece of information can be linked with the context that would provide its full meaning, so the perspective is reversed. The onus is on the user to navigate these links as required to get sufficient information about the context. To facilitate her or his task, the structure of the graphs they have to navigate (A-box or assertions-box) is made publicly available (T-box or terminology-box).
 
 For instance, a book of quotations may have a chapter called "quotations from the Great Helmsman", containing a list of quotations. It may also have a separate chapter called "index of authors", with an entry ("the Great Helmsman") linked with said quotations chapter. Different books of quotations exist that are however hard to link - there is no simple answer to "what is a complete list of quotations by person X ?". Multiple queries against multiple books would need to be launched and summarized.
 
