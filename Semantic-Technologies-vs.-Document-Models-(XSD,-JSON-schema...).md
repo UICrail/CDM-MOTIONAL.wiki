@@ -12,7 +12,9 @@ For instance, a book of quotations may have a chapter called "quotations from th
 Semantic technologies would consider publishing two or more ontologies instead of a book:
 * one (or more) of authors (with "the Great Helmsman" included in at least one of these), and
 * one or more of quotations.
-Each quotation would be traceable to its author. To compile all quotations by "the Great Helmsman", a preliminary step would be needed, which is to align all authors ontologies, e.g. by declaring that "the Great Helmsman" and "President Mao Zedong" are the same. This preliminary step is also needed with books. The difference is, in the case of semantic technologies, we can formally express, once and for all, that the two names refer to the same person, and other data crawlers (human as well as machines) will be able to draw consequences.
+Each quotation would be traceable to its author.
+
+To compile all quotations by "the Great Helmsman", a preliminary step would be needed, which is to align all authors ontologies, e.g. by declaring that "the Great Helmsman" and "President Mao Zedong" are the same. This preliminary step is also needed with books. The difference is, in the case of semantic technologies, we can formally express, once and for all, that the two names refer to the same person, and other data crawlers (human as well as machines) will be able to draw consequences.
 
 # Technical consequences
 In JSON or XML, the typical construct is "some container contains another container etc. that contains a list of elements". No container(s), no element.
