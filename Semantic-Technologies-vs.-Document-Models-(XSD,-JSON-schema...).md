@@ -25,4 +25,10 @@ Formally, SHACL shapes can ensure completeness for particular use cases a priori
 
 Creating data subsets remains possible, but only if needed, e.g. for storage space issues. But creating ad hoc subsets results in duplicates and raises sync issues, while semantic technologies would consider the WorldWideWeb as a single dataspace (with _virtually_ unlimited capacity) without duplicates, ideally (___no waste___ of resources).
 
-Example: in the CCS/TMS model, track edge geometries are in containers. The container bears information such as a version timestamp that is applicable to each contained element. In the CDM, the version time stamp may then be referred to by each geometry element, via a property "trackEdgeGeometryContainerTimeStamp", a sub-property of "hasTimeStamp". This is, by the way, an example of a sub-property being defined to introduce a narrower meaning: having a timestamp is vague...
+Example: in the CCS/TMS model, track edge geometries are in containers. The container bears information such as a version timestamp that is applicable to each contained element. In the CDM, the version time stamp may then be referred to by each geometry element, via a property "trackEdgeGeometryContainerTimeStamp", a sub-property of "hasTimeStamp". This is, by the way, an example of a sub-property being defined to introduce a narrower meaning: nearly anything can have a timestamp, and the timestamp has no intrinsic meaning except that it refers to a date and time...
+
+# Non-technical consequences
+
+Of course the "narrower meaning" needs to be documented, preferably by copying the definition found in the original model. Identifiers tend to be long, but that's to avoid confusion or name collisions, rather than making them self-explanatory.
+
+No matter how sophisticated, models (or ontologies) should be thoroughly documented, preferably on the Web and not behind a paywall. Good examples can be found in EULYNX DataPrep, IFC 4.3, TRANSMODEL, ... and **this is precisely a major reason why these models were chosen** to become part of the CDM as a "federated model".
