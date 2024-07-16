@@ -24,7 +24,7 @@ The most fundamental feature of semantic technologies is that everything can be 
 
 Setting up URI schemes to avoid naming collisions is a necessary precaution. Conversely, if (mainly for historic reasons) the same thing is represented by two or more URIs, the RDF/OWL formalism allows to state this.
 
-Entities that do not need to be directly addressable can be encoded as blank nodes, not consuming any URI. Example: the coordinates of a point location, that only make sense if the point has been defined beforehand (e.g. "the location of a balise").
+Entities that do not need to be directly addressable can be encoded as blank nodes, not consuming any URI. Example: the coordinates of a point location only make sense if that point was defined beforehand (e.g. as "the location of balise 714"). To retrieve the coordinates, knowing the balise is essential. The coordinates have no personality on their own that would deserve URIs to make them accessible.
 
 ## Containment relationships
 In JSON or XML, the typical construct is "some container contains another container etc. that contains a list of elements". No container(s), no element.
