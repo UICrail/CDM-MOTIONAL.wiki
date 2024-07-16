@@ -2,7 +2,7 @@
 Document models result in data being delivered in files, often of type *.xml or *.json. Each file can be seen as a document, the IT version of a book or a ledger.
 
 These files follow a document model (XML Schema definition, or JSON Schema) that foresees that atomic data are contained in (nested) containers. These containers can be construed as books, chapters, sections, paragraphs, etc., mimicking paper books, folders, or similar familiar ways of setting up documentation. The top-down perspective is dominating, although there are definitely crosslinks: for instance, between the main book part and its various indexes and reference tables. Main drawbacks are:
-* it is difficult to make sense of a particular piece of information without considering the whole document;
+* it is difficult to make sense of a particular piece of information without considering ___the whole___ document;
 * it is difficult to refer to other documents, as information elements have no global identifier. Admittedly, books and magazines have ISBNs and ISSNs, making formal cross-references possible at book level, but no lower. This is however the first step that ultimately leads to semantic technologies (RDF, OWL, SHACL, and the Semantic Web).
 
 Semantic technologies emphasize that each atomic piece of information can be linked with the context that would provide its full meaning, so the perspective is reversed. The onus is on the user to navigate these links as required to get sufficient information about the context. To facilitate her or his task, the structure of the graphs they have to navigate (A-box or assertions-box) is made publicly available (T-box or terminology-box).
