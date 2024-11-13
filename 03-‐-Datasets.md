@@ -5,7 +5,7 @@ Partners to the [Europe's Rail MOTIONAL Project](https://projects.rail-research.
 # Infrastructure Datasets
 
 | Dataset  | Source | Licence  | Format | Notes on dataset | CDM-dataset | Notes on CDM dataset |
-| ------------- | -------------  | ------------- | ------------- |  ------------- | ------------- | ------------- |
+| ------------- | -------------  | -------------------- | -------------------------- |  ------------- | ------------- | -------------------------- |
 | Baltic Network | Trafikverket  | CC BY-NC-SA 4.0 | XML (Trafikverket schema) | Realistic network with various characteristics, transposed in the Baltic sea for anonymyzation |  (Not available) | (Not available) |
 |  Simplest Example-2.4 | Norwegian Railway Directorate  | CC BY 4.0 (→ Oct 2026) <br> CC BY-ND 4.0 (after Oct 2026)  | railML | Simple network (5 linear elements, 1 platform, a few signals, one bridge) |  ------------- | topology (v0.7) only |
 | Simple Example+RTC | Norwegian Railway Directorate |  CC BY 4.0 (→ Oct 2026) <br> CC BY-ND 4.0 (after Oct 2026) | railML | Simple network (8 linear elements, a few signals and platforms, one bridge), intended for runtime calculation |  ------------- | topology (v0.7) only |
@@ -17,4 +17,4 @@ Partners to the [Europe's Rail MOTIONAL Project](https://projects.rail-research.
 Upcoming "soon"
 
 | Dataset  | Source | Licence  | Format | Notes on dataset | CDM-dataset | Notes on CDM dataset |
-| ------------- | -------------  | ------------- | ------------- |  ------------- | ------------- | ------------- |
+| ------------- | -------------  | -------------------- | -------------------------- |  ------------- | ------------- | -------------------------- |
