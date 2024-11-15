@@ -4,18 +4,18 @@ Partners to the [Europe's Rail MOTIONAL Project](https://projects.rail-research.
 
 # Infrastructure Datasets
 
-| Dataset  | Source | Licence  | Format | Notes on dataset | CDM-dataset | Notes on CDM dataset |
-| ------------- | -------------  | -------------------- | -------------------------- |  ------------- | ------------- | -------------------------- |
-| Baltic Network | Trafikverket  | CC BY-NC-SA 4.0 | XML (Trafikverket schema) | Realistic network with various characteristics, transposed in the Baltic sea for anonymyzation |  (Not available) | (Not available) |
-|  Simplest Example-2.4 | Norwegian Railway Directorate  | CC BY 4.0 (→ Oct 2026) <br> CC BY-ND 4.0 (after Oct 2026)  | railML | Simple network (5 linear elements, 1 platform, a few signals, one bridge) |  (link) | topology (v0.7) only |
-| Simple Example+RTC | Norwegian Railway Directorate |  CC BY 4.0 (→ Oct 2026) <br> CC BY-ND 4.0 (after Oct 2026) | railML | Simple network (8 linear elements, a few signals and platforms, one bridge), intended for runtime calculation |  (link) | topology (v0.7) only |
-| Scheibenberg | EU-Rail System Pilar | To be clarified<br>("Open Data") | System Pillar CCS/TMS Data Model v0.4.2  | ------------- | (link) | topology (v0.7), geometry (IFC adapter) |
-| Sample Railyard| EU-Rail FP1 | CC BY 4.0 | CDM | Inspired from [OpenTrack document](https://www.opentrack.ch/opentrack/downloads/IT10rail.OpenTrack.Kerwien.pdf) | (link) | topology (v0.7) only |
-| Alnabru Railyard| EU-Rail FP1 | Track geometry © OpenStreetMap under ODbL | OSM| Extract using Turbo Overpass | (link) | topology (v0.7) only |
+| Dataset  | Source | Licence  | Format | Notes on dataset | CDM-dataset | CDM vocabularies used | Notes on CDM dataset |
+| ------------- | -------------  | -------------------- | -------------------------- |  ------------- | ------------- | -------------------------- | -------------------------- |
+| Baltic Network | Trafikverket  | CC BY-NC-SA 4.0 | XML (Trafikverket schema) | Realistic network with various characteristics, transposed in the Baltic sea for anonymyzation |  (tbc) | (tbc) | (tbc) |
+|  Simplest Example-2.4 | Norwegian Railway Directorate  | CC BY 4.0 (→ Oct 2026) <br> CC BY-ND 4.0 (after Oct 2026)  | railML | Simple network (5 linear elements, 1 platform, a few signals, one bridge) |  (link) | RSM topology (v1.0rc1), GeoSPARQL | _(For demonstration purposes)_<br>focus on topology, other elements to come |
+| Simple Example+RTC | Norwegian Railway Directorate |  CC BY 4.0 (→ Oct 2026) <br> CC BY-ND 4.0 (after Oct 2026) | railML | Simple network (8 linear elements, a few signals and platforms, one bridge), intended for runtime calculation |  (link) | RSM topology (v1.0rc1), , GeoSPARQL | _(For demonstration purposes)_<br>focus on topology, other elements to come |
+| Scheibenberg | EU-Rail System Pilar | To be clarified<br>("Open Data") | System Pillar CCS/TMS Data Model v0.4.2  | ------------- | (link) | RSM topology (v1.0rc1), IFC alignment | focus on topology, IFC |
+| Sample Railyard| EU-Rail FP1 | CC BY 4.0 | CDM | Inspired from [OpenTrack document](https://www.opentrack.ch/opentrack/downloads/IT10rail.OpenTrack.Kerwien.pdf) | (link) | RSM topology (v1.0rc1), , GeoSPARQL | focus on topology, other elements to come |
+| Alnabru Railyard| EU-Rail FP1 | Track geometry © OpenStreetMap under ODbL | OSM| Extract using Turbo Overpass | (link) | RSM topology (v1.0rc1), , GeoSPARQL | focus on topology, OSM geometry |
 
 # Rolling Stock Datasets
 
 Upcoming "soon"
 
-| Dataset  | Source | Licence  | Format | Notes on dataset | CDM-dataset | Notes on CDM dataset |
-| ------------- | -------------  | -------------------- | -------------------------- |  ------------- | ------------- | -------------------------- |
+| Dataset  | Source | Licence  | Format | Notes on dataset | CDM-dataset | CDM vocabularies used | Notes on CDM dataset |
+| ------------- | -------------  | -------------------- | -------------------------- |  ------------- | ------------- | -------------------------- | -------------------------- |
