@@ -27,7 +27,7 @@ Within the CDM, two types of models coexist:
 ### Model Onboarding
 
 * **Semantics**: The CDM embraces a semantic approach, models available in the form of ontology shall be preferred.
-* **Open Licence**: The CDM promotes unhindered usage of the model and a cornerstone of this strategy is the usage of Open Licences (see [OSI-approved licences](https://opensource.org/licenses)).
+* **Open Licence**: The CDM promotes unhindered usage of the model and a cornerstone of this strategy is the usage of Open Licences (see [OSI-approved licences](https://opensource.org/licenses)). Particular attention shall be given to possibility to produce derivatives and to allow unhindered commercial usage as, otherwise, such restrictions woould hinder respectively extensions required by CDM or commercial usage of the CDM.
 * **Long term**: Usage of the CDM is expected to take place over a long period of time. Models considered for federation into the CDM shall be associated with long term organizations (even though the requirement for an open licence somehow mitigates the possible impact of the lifecycle of source organizations).
 
 ### Model Integration Standards
