@@ -2,7 +2,7 @@
 
 Partners to the [Europe's Rail MOTIONAL Project](https://projects.rail-research.europa.eu/eurail-fp1/) is working on making available various datasets available, using the CDM vocabulary. The table below summarizes the available datasets, their origin, their characteristics and the licence under which they are made available.
 
-Please report any anomalies as issues in the present repository.
+Please report any anomalies or wishes as __issues in the present repository__.
 
 Also, before you report thousands of apparent anomalies, please remember that the conventions regarding the _representation_ of navigability properties have evolved since RSM 1.2, while the underlying concepts remain the same. Please refer to the [Semantic RSM wiki](https://github.com/UICrail/SemanticRSM/wiki).
 
