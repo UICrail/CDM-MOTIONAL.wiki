@@ -2,6 +2,8 @@
 
 The Conceptual Data Model (CDM) design approach is based on a federation of models in order to leverage existing work, limit data silos and facilitate in general interoperability. Within that federation, models may have roles of different nature and levels of implication. The present document outlines the principles of governance within the Conceptual Data Model (CDM) and Standard Operation Procedures (SOPs) to manage the evolution of the CDM, at the level of expressiveness of the CDM model as a whole (such as request for extensions) or at the level of evolution within the federation (i.e. adding or removing model(s) within the federation).
 
+The Conceptual Data Model (CDM) is intended for use in a various set of circumstances; in particular, there is no intention to preclude its use in a commercial setting or in a private setting with proprietary extensions. Likewise, the terms of use of the CDM shall not foresee at the level of the model itself any requirement for certification of an implementation leveraging CDM elements.
+
 # Status
 
 This document shall be considered a **Draft**.
