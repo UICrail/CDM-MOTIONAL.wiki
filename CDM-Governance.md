@@ -24,6 +24,23 @@ Within the CDM, two types of models coexist:
     * **Model Validation and Verification**: Outline standards for validating contributed models against operational requirements to maintain federation quality.
     * **Opt-Out Process**: Specify how entities can opt-out of contributing models, including procedures for model withdrawal, data cleanup, and impact assessment.
 
+### Model Onboarding
+
+* **Semantics**: The CDM embraces a semantic approach, models available in the form of ontology shall be preferred.
+* **Open Licence**: The CDM promotes unhindered usage of the model and a cornerstone of this strategy is the usage of Open Licences (see [OSI-approved licences](https://opensource.org/licenses)).
+* **Long term**: Usage of the CDM is expected to take place over a long period of time. Models considered for federation into the CDM shall be associated with long term organizations (even though the requirement for an open licence somehow mitigates the possible impact of the lifecycle of source organizations).
+
+### Model Integration Standards
+
+* **Semantics**: The CDM embraces a semantic approach, candidates for participation to the federation shall have an emphasis on strong semantics.
+* **Documentation**: Candidates for participation to the federation shall exhibit efforts towards thoroughly documenting the models. This may take multiple forms: documentation of the model concepts, sample datasets, sample supporting code, ...
+* **Standards / model reuse**: Candidates for participation to the federation shall favour documented reuse of other standards as compared to reproduction / copy of other standards or models.
+
+### Opt-Out Process
+
+* **Heads-Up**: Although participation to the CDM as a _Participating Model_ is voluntary, candidates for participation to the federation shall provide advance notice as early as possible if considering to opt-out from the federation.
+* **Change of licence**: A _Participating Model_ switching away from an _Open Licence_ would de facto signal it is opting out of the federation. The mandatory usage of an _Open Licence_ when joining the federation shall mitigate the impact of such change: this would in particular protect usage _till-date_ of the CDM but would need to be assessed for CDM evolutions.
+
 ## Model Update and Maintenance SOP
 
 * **Purpose**: Ensure that models within the federation remain current and consistent with real-world conditions.
