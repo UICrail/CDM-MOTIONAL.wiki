@@ -4,7 +4,7 @@ The Conceptual Data Model (CDM) design approach is based on a federation of mode
 
 # Status
 
-This document shall be considered a Draft.
+This document shall be considered a **Draft**.
 
 # Federation of models: types of models
  
@@ -50,6 +50,12 @@ Within the CDM, two types of models coexist:
     * **Ad-hoc updates**: Provide a protocol for unscheduled updates.
     * **Version Control**: Implement version control procedures to track changes, validate updates, and avoid conflicts among models.
 
+### Scheduled Updates
+
+### Ad-hoc updates
+
+### Version Control
+
 ## Dispute Resolution SOP
 
 * **Purpose**: Resolve disputes among federated entities regarding model contribution, data usage, or model accuracy.
@@ -58,6 +64,12 @@ Within the CDM, two types of models coexist:
     * **Dispute Logging and Reporting**: Define a protocol for logging disputes, including the details of the issue, involved entities, and supporting data.
     * **Mediation Process**: Outline a step-by-step process for mediating dispute.
     * **Escalation Framework**: Include escalation paths if issues cannot be resolved at lower levels, specifying timelines for each stage of the dispute.
+
+### Dispute Logging and Reporting
+
+### Mediation Process
+
+### Escalation Framework
 
 ## Model Lifecycle and Decommissioning SOP
 
@@ -68,4 +80,8 @@ Within the CDM, two types of models coexist:
     * **Notification and Impact Assessment**: Require entities to provide advance or monitor notice of decommissioning plans, along with an assessment of the impact on federation operations.
     * **Model Preservation or Archiving**: Outline procedures for archiving models.
 
+### Decommissioning Criteria
 
+### Notification and Impact Assessment
+
+### Model Preservation or Archiving
