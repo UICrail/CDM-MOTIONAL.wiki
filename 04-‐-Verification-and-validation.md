@@ -28,3 +28,7 @@ An English sentence can be correct but meaningless. A famous example is ["Colorl
 No _reasoner_ can detect nonsense. AI tools might detect nonsense: for instance, ChatGPT 4o correctly diagnoses the above example as grammatically correct but meaningless. Closer to our domain, "A signal has a group of default aspects" is recognized as probably meaningful, depending on the context (rail, electronics, software). It seems possible to use ontology translations in plain English (e.g. using Fluent Editor (available in the Microsoft Store; free; by Cognitum) and feed it to AI.
 
 Awaiting setup and certification of such testing tools (and even after that), we rely on expert opinion.
+
+# Any opinion, ChatGPT 4o ?
+<img width="713" alt="image" src="https://github.com/user-attachments/assets/9dc08602-725b-4d9b-9749-43497f6f848e" />
+
