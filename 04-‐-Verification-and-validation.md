@@ -12,6 +12,15 @@ OWL2 DL is often used as it is decidable, but with exponential complexity. OWL R
 
 Checking conformance with a particular profile can be done with the [OWL API](https://owlcs.github.io/owlapi/). Other tools (OWL2 DL reasoners such as HermiT and Pellet; EDDY software...) do not completely satisfy.
 
+## OOPS!
+<... introduce OOPS! >
+
+OOPS! delivers a diagnosis with several levels of warning, called "pitfalls". Pitfalls are classified as "important", "minor"...
+
+While all identified pitfalls are worth considering, whether they should be corrected for "certifying" an ontology is an open question. Two concrete examples:
+* missing annotations, though ranked "minor", is actually severe in an environment where ontologies are shared to a broad community and their shared understanding may be safety-relevant.
+* missing domain or range in properties, though ranked "important", is not relevant when the concerned properties only introduce semantic distinctions but share exactly the same domain and range defined in their common super-property.
+
 # Semantic checking
 
 An English sentence can be correct but meaningless. A famous example is ["Colorless green ideas sleep furiously."](https://en.wikipedia.org/wiki/Colorless_green_ideas_sleep_furiously).
