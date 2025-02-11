@@ -1,14 +1,16 @@
-A few preliminary thoughts
+... A few preliminary thoughts ...
 
 # Formal checking
 ## Consistency, coherence
 
 Ontologies must be checked for consistency and coherence, i.e. absence of logical contradictions and possibility to create non-empty instances of what is being modelled. This is usually done with a reasoner. HermiT and Pellet (built into Protégé 5.x) are commonly used for such checks.
 
-## OWL2 profiles
+## OWL2 profile checking
 
 Ontologies are usually developped using OWL2 profiles (subsets and precautions for use). OWL2 Full is most expressive, but not decidable.
 OWL2 DL is often used as it is decidable, but with exponential complexity. OWL RL, a subset of OWL2 DL, is obviously decidable but guarantees polynomial complexity.
+
+Checking conformance with a particular profile can be done with the [OWL API](https://owlcs.github.io/owlapi/). Other tools (OWL2 DL reasoners such as HermiT and Pellet; EDDY software...) do not completely satisfy.
 
 # Semantic checking
 
@@ -16,4 +18,4 @@ An English sentence can be correct but meaningless. A famous example is ["Colorl
 
 No _reasoner_ can detect nonsense. AI tools might detect nonsense: for instance, ChatGPT 4o correctly diagnoses the above example as grammatically correct but meaningless. Closer to our domain, "A signal has a group of default aspects" is recognized as probably meaningful, depending on the context (rail, electronics, software). It seems possible to use ontology translations in plain English (e.g. using Fluent Editor (available in the Microsoft Store; free; by Cognitum) and feed it to AI.
 
-Awaiting certification of such testing tools (and even after that), we will rely on expert checking.
+Awaiting setup and certification of such testing tools (and even after that), we rely on expert opinion.
