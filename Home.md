@@ -11,4 +11,4 @@ _Why_ do we need ___yet another IT technology___ for the purpose of seamless dat
 
 The problem is, in complex distributed systems, or rather "systems of systems", such technologies lose efficiency. This gave rise to semantic web technologies from the late XXth century, technologies that are now widely adopted in biology or pharma industry, and start to spread over infrastructure or network managers.
 
-Of course, there are the seminal publications by [Tim Berners-Lee](https://en.wikipedia.org/wiki/Tim_Berners-Lee). The reader can however find a short, down-to-earth apologia (not: apology!) under [[02-Semantic-Technologies-vs.-Document-Models-(XSD,-JSON-schema...]].
+Of course, there are the seminal publications by [Tim Berners-Lee](https://en.wikipedia.org/wiki/Tim_Berners-Lee). The reader can however find a short, down-to-earth apologia (not: apology!) under [[02-Semantic-Technologies-vs.-Document-Models-(XSD,-JSON-schema...)]].
