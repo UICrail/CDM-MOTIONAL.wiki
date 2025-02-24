@@ -2,7 +2,7 @@ Welcome to the CDM-MOTIONAL wiki!
 
 # What is the CDM?
 
-CDM means "Conceptual Data Model", a coined expression rooted in ancient railway research history, hence not completely describing the thing itself. See [this page](https://github.com/UICrail/CDM-MOTIONAL/wiki/What-is-the-CDM%3F) for more details.
+CDM means "Conceptual Data Model", a coined expression rooted in ancient railway research history, hence not completely describing the thing itself. See [[01-What-is-the-CDM?]] for more details.
 
 # Semantic web advocacy
 The CDM, as developed under MOTIONAL, fully embraces Semantic Web technologies
