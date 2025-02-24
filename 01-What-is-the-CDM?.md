@@ -111,6 +111,9 @@ As of today (9 July 2024):
 * Experimental use of IFC data, both in STEP format and in RDF format, has started.
 * Deliverables D30.1 and D30.2, both expected to be delivered on MOTIONAL month 40, are under development (mainly as GitHub repositories). They will be submitted by the end of July 2024 as a "50% milestone", as requested by the Project Management Office.
 
+# CDM Verification and validation
+See [[04 Verification and validation]]
+
 # CDM Governance
 See [[05 CDM Governance]]
 
