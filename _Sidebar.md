@@ -5,6 +5,8 @@
 
 SP use cases
 
+FP1 use cases
+
 FP3 use cases
 
 FP5 use cases
