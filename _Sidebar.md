@@ -1,7 +1,7 @@
 ## Navigation
 General considerations
 
-[[03_-_Datasets]]
+[[03-Datasets]]
 
 SP use cases
 
