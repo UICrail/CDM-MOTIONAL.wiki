@@ -1,5 +1,5 @@
 ## Principles
-The CDM is not "yet another comprehensive data model". It is an attempt to federate and, where necessary, complement existing models in order to express meaningful information about railway systems, regardless of any particular usage or technology.
+The CDM is not "yet another comprehensive data model".
 
 [[01 What is the CDM?]]
 
