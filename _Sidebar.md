@@ -20,4 +20,5 @@ No "model" without datasets - the proof of the pudding is in the eating.
 
 ## Governance
 A working federation needs governance rules to preserve the autonomy of each member while ensuring collective efficiency.
+
 [[05 CDM Governance]]
