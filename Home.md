@@ -9,6 +9,6 @@ The CDM, as developed under MOTIONAL, fully embraces Semantic Web technologies
 
 _Why_ do we need ___yet another IT technology___ for the purpose of seamless data exchange across railway-related actors and applications? After all, RDBMS for storage and XML for data exchange do most of the job every day, and pretty well.
 
-The problem is, in complex distributed systems, or even "systems of systems", such technologies lose efficiency. This gave rise to semantic web technologies from the late XXth century, technologies that are now widely adopted in biology or pharma industry, and start to spread over infrastructure or network managers.
+The problem is, in complex distributed systems, or even "systems of systems", such technologies lose efficiency. This gave rise to semantic web technologies from the late XXth century, technologies that are now widely adopted in biology, pharma industry, and more recently civil engineering, and start to spread over infrastructure or network managers.
 
 Of course, there are the seminal publications by [Tim Berners-Lee](https://en.wikipedia.org/wiki/Tim_Berners-Lee). The reader can however find a short, down-to-earth apologia (not: apology!) under [[02-Semantic-Technologies-vs.-Document-Models-(XSD,-JSON-schema...)]].
