@@ -1,5 +1,5 @@
 # Foreword
-Not awaiting the delivery of "formalized" use cases, FP1 WP30 used available FP% deliverables to identify useful CDM features to be created or amended.
+Not awaiting the delivery of "formalized" use cases, FP1 WP30 used available FP5 deliverables to identify useful CDM features to be created or amended.
 
 # From draft deliverables
 ## D32.2: Recommendations to reduce technical barriers and improve the quality and availability of data
