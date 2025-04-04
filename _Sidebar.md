@@ -19,7 +19,9 @@ No "model" without datasets - the proof of the pudding is in the eating.
 [[03 Datasets]]
 
 ## Verification and validation
+CDM is meant to be run, and prepared for that.
 
+[[04 Verification and validation]]
 
 ## Governance
 A working federation needs governance rules to preserve the autonomy of each member while ensuring collective efficiency.
