@@ -1,8 +1,9 @@
-## Navigation
+## Principles
 [[01 What is the CDM?]]
 
 [[03 Datasets]]
 
+## Use cases
 SP use cases
 
 FP1 use cases
