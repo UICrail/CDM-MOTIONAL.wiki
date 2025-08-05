@@ -3,6 +3,8 @@ The CDM is not "yet another comprehensive data model".
 
 [[01 What is the CDM?]]
 
+[[Modules ‐ what are these and do we need them?]]
+
 ## Use cases
 Use cases orient the CDM development, and the most relevant ones will also become test cases.
 
