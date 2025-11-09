@@ -24,7 +24,7 @@ No "model" without datasets - the proof of the pudding is in the eating.
 ## Toolsets
 CDM is meant to be run, and prepared for that.
 
-[[04 Toolsets]]
+[[04 Ontology toolsets]]
 
 ## Governance
 A working federation needs governance rules to preserve the autonomy of each member while ensuring collective efficiency.
