@@ -38,3 +38,5 @@ Awaiting setup and certification of such testing tools (and even after that), we
 # Any opinion, ChatGPT 4o ?
 <img width="713" alt="image" src="https://github.com/user-attachments/assets/9dc08602-725b-4d9b-9749-43497f6f848e" />
 
+Interestingly, some toolsets (such as ROBOT) were not detected.
+
