@@ -21,6 +21,12 @@ While all identified pitfalls are worth considering, whether they should be corr
 * missing annotations, though ranked "minor", is actually severe in an environment where ontologies are shared to a broad community and their shared understanding may be safety-relevant.
 * missing domain or range in properties, though ranked "important", is not relevant when the concerned properties only introduce semantic distinctions but share exactly the same domain and range defined in their common super-property.
 
+## Robot
+
+ROBOT is ["a tool for working with Open Biomedical Ontologies (OBO)"](https://robot.obolibrary.org/). Some of its capabilities are relevant here.
+
+ROBOT was especially designed to use multiple ontologies, or ontology extracts, and combine them into an "application ontology": this is close to CDM use cases.
+
 # Semantic checking
 
 An English sentence can be correct but meaningless. A famous example is ["Colorless green ideas sleep furiously."](https://en.wikipedia.org/wiki/Colorless_green_ideas_sleep_furiously).
